@@ -19,8 +19,7 @@ GÉRER MON SED
 ALERTES (liste les alertes des RDV et traitements)
 
 INFOS SED
-- Présentation
-- Articles
+- Généralités
 
 FAQ 
 - Lister des questions / réponses que les gens peuvent se poser sur les types de données, le stockage, etc.. 
